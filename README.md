@@ -1,4 +1,5 @@
-This repository contains following sub repositories
+
+This repository contains following Python Automation Projects,Basic Python Codes and Several Machine Learning Case Studies
 <table>
       <thead>
         <tr>
